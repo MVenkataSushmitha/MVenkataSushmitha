@@ -2,7 +2,7 @@
 
 ### Software Engineer | Java Backend Development | AI Engineering
 
-I’m a Software Engineer with professional experience building and supporting enterprise backend applications using Java, Spring Boot, REST APIs, microservices, databases, Kafka, and Azure.
+I’m a Software Engineer with professional experience building backend applications using Java, Spring Boot, REST APIs, microservices, databases, Kafka, and Azure.
 
 Currently expanding my expertise in Artificial Intelligence, Generative AI, Large Language Models, and AI-powered application development.
 
