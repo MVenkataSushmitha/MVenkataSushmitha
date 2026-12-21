@@ -1,23 +1,25 @@
-# Hi, I'm Sushmitha  👋
+# Hi, I'm Sushmitha 👋
 
-### Software Engineer | Java Backend Development | AI Engineering
+### Software Engineer | Java Backend | Exploring AI Engineering
 
-I’m a Software Engineer with professional experience building backend applications using Java, Spring Boot, REST APIs, microservices, databases, Kafka, and Azure.
+Software Engineer with 2+ years of experience in backend development, building and enhancing enterprise applications using **Java, Spring Boot, REST APIs, microservices, SQL, Kafka, and Microsoft Azure**.
 
-Currently expanding my expertise in Artificial Intelligence, Generative AI, Large Language Models, and AI-powered application development.
+Experienced in backend development, API integrations, troubleshooting, automation, application security, and working with cloud-based enterprise systems.
 
-I enjoy solving engineering problems, exploring system design, and building scalable, maintainable software.
+Currently expanding my expertise in **Generative AI, LLM applications, RAG, and AI-powered systems** through hands-on development.
 
-## 🛠️ Technical Skills
+Interested in opportunities across Backend Engineering, Software Development, Applied AI, and Forward Deployed Engineering.
 
-**Languages**
+## 💻 Technical Skills
+
+**Programming Languages**
 - Java
 - Python
 - SQL
 
-**Backend Development**
+**Backend & Frameworks**
 - Spring Boot
-- REST APIs
+- RESTful APIs
 - Microservices
 - JDBC
 - Apache Kafka
@@ -26,40 +28,77 @@ I enjoy solving engineering problems, exploring system design, and building scal
 - MySQL
 - Cassandra
 
-**Cloud & Tools**
+**Cloud & DevOps**
 - Microsoft Azure
+- Azure Functions
+- Azure Blob Storage
 - Azure DevOps
-- Git
-- Maven
-- Postman
-- JUnit
+- Git & Maven
 
-**AI Engineering – Currently Exploring**
-- Machine Learning
+**Testing & Engineering Tools**
+- JUnit
+- Postman
+- Git
+- Veracode
+- AppScan
+
+**AI & Generative AI – Currently Exploring**
+- Machine Learning Fundamentals
 - Large Language Models (LLMs)
 - Prompt Engineering
 - Retrieval-Augmented Generation (RAG)
-- AI Agents
+- AI Agents & Tool Calling
 
-## 🚀 Areas of Interest
+## 🚀 Featured Projects
 
-- Backend Engineering and Distributed Systems
-- Data Structures and Algorithms
-- Generative AI and LLM Applications
+### [Nexora](https://github.com/MVenkataSushmitha/Nexora) 🚧
+**Multi-Tenant, Event-Driven Notification Platform**
+
+*Currently under active development.*
+
+Designing and building a centralized notification platform that enables multiple businesses and their applications to submit notifications through a unified API.
+
+**Technology Stack:** Java 21 · Spring Boot · Maven · REST APIs
+
+**Implemented**
+- Spring Boot application setup.
+- RESTful health-check API.
+- Notification submission API.
+- Request DTOs and input validation.
+- HTTP status handling for asynchronous processing workflows.
+
+**Planned**
+- Multi-tenant authentication and authorization.
+- Database persistence.
+- Event-driven architecture with Kafka.
+- Asynchronous notification processing.
+- Retry mechanisms and failure handling.
+- AI-powered notification capabilities.
+
+[View Repository →](https://github.com/MVenkataSushmitha/Nexora)
+
+## 🎯 Career Interests
+
+- Java Backend Engineering
+- Software Development Engineering (SDE)
+- Distributed Systems & Microservices
+- Applied AI & Generative AI Engineering
+- Forward Deployed Engineering (FDE)
 - Cloud-Native Application Development
-- Software Architecture and System Design
+- System Design & Scalable Architectures
 
-## 📌 Featured Projects
+## 📚 Currently Learning
 
-*Projects are being developed and documented. Check back soon!*
+- Advanced Java and Spring Boot
+- Data Structures & Algorithms
+- Low-Level and High-Level System Design
+- Generative AI and LLM Application Development
+- Building production-oriented backend and AI applications
 
-## 📈 Continuous Learning
+## 📫 Connect With Me
 
-- Strengthening Java and backend engineering expertise.
-- Practicing Data Structures and Algorithms.
-- Exploring Generative AI and practical LLM applications.
-- Building hands-on projects and improving software engineering practices.
+- **GitHub:** [MVenkataSushmitha](https://github.com/MVenkataSushmitha)
 
 ---
 
-*Building, learning, and engineering better solutions every day.*
+*Building scalable software, exploring intelligent systems, and continuously growing as an engineer.*
