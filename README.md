@@ -37,10 +37,8 @@ Interested in opportunities across Backend Engineering, Software Development, Ap
 
 **Testing & Engineering Tools**
 - JUnit
-- Postman
+- Postman/Bruno
 - Git
-- Veracode
-- AppScan
 
 **AI & Generative AI – Currently Exploring**
 - Machine Learning Fundamentals
